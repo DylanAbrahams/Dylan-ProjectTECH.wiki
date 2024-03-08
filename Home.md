@@ -15,6 +15,7 @@ Concept 2. Games
 
 
 
+
 Week 4:
 - Ik ga het filtersysteem maken voor kunst
 - Het idee: je krijgt 1 kunstwerk op je scherm te zien met de bijhorende data, deze kan je dan een rating geven

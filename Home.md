@@ -1,17 +1,5 @@
-Welcome to the Dylan-ProjectTECH wiki!
+Dit is de wiki van Dylan Abrahams van Team 1 van Project Tech Blok 3 Klas 2. Hierin vertel ik over mijn ervaring met het project, wat allemaal gelukt of mislukt is en wat ik allemaal heb geleerd. In week 1 en 2 zijn we alleen maar bezig geweest met opdrachten en theorie dus we beginnen bij week 3.
 
-Concept 1. Reisbestemmingen. 
-- Waar wil je heen? Welk land/continent?
-- Warm of koud?
-- Vakantie of zaken?
-- Drukte
-- Dichtbij of ver weg?
-
-Concept 2. Games
-- Gamegenres (RPG, Shooter, Horror, Platformers etc.)
-- Welke games heb je gespeeld. Hoe leuk vond je ze?
- - Je krijt een game te zien. Dan heb je keuze uit goud, zilver, bronze en niet gespeeld.
-- Leeftijd doelgroep
 
 
 Week 3:

@@ -10,8 +10,8 @@ Week 4:
 
 Ik heb afgelopen week samen met mijn team ons gezamelijke website laten werken met nodemon, express, dotenv etc. Nu kunnen we de data uit MongoDB ophalen en ook posten. Nu kunnen we beginnen met onze eigen onderdelen. Ik ga de main funcite maken voor het kiezen van een museum. 
 Het idee: je krijgt 1 kunstwerk op je scherm te zien met de bijhorende data, deze kan je dan een rating geven. Je kan kiezen tussen slecht, saai, neutraal, goed en geweldig. Tot nu toe kan ik 1 willekeurige data document laten laden, ik ga een knop toevoegen waardoor hij de volgende zou laden zonder dat hij een gaat loopen. Ik heb nu een knop die ervoor zorgt dat het volgende kunstwerk in de database wordt laten zien. Wanneer het 20ste document wordt geladen, begint hij weer bij document 0. Volgende week ga ik proberen om deze op een random volgorde te laten afspelen.
-
-
+ 
+ 
 Week 5:
 
 Het is mij gelukt om een knop toe te voegen die je naar het volgende kunstwerk brengt. Voor nu heb ik een 'Volgende' knop. Later wordt deze vervangen met de 5 keuzes die bepalen hoe leuk de gebruiken het kunstwerk vindt. De volgende dag is het me gelukt om de data te laten zien in een random volgorde. Verder heb ik geprogrammeerd dat als je 20 keer op de 'Volgende' knop drukt dat je dan naar een andere pagina gaat. Als een kunstwerk al voorbij is gekomen, wordt deze niet nog een keer afgespeeld. De volgende stap is om plaatjes toe te voegen. Voor elk kunstwerk is een plaatje die erbij wordt laten zien. De plaatjes zijn niet in de database, want MongoDB slaat alles als document op. Ze kunnen alleen tekst opslaan. Ik heb alle afbeeldingen van kunst in een /uploads folder gezet en heb elke afbeelding de naam gegeven van het ID van het kunstwerk op MongoDB. In het EJS bestand worden de plaatjes opgehaald met <%= art._id %>.jpg wat ervoor zorgt dat het ID wordt opgeroepen met .jpg er achter, wat ervoor zorgt dat de afbeelding wordt opgeroepen. Als laatste is het gelukt om mijn pagina te combineren met die van de frontenders. Ik heb mijn code toegepast op hun HTML en CSS en deze werkt. Het enige wat we moeten veranderen zijn de beoordelingsknoppen. De frontenders hadden img's gebruikt, maar ik had een button gebruikt. Dit moeten we dus nog oplossen.
@@ -27,6 +27,10 @@ Week 7:
 
 De homepagina is zo goed als af, alleen de CSS moet nog worden afgemaakt. Als volgende pagina ben ik begonnen aan de likes page. Hierin zie je elk kunstwerk die je een beoordeling hebt gegeven, met de bijhorende data en de smiley die je hebt gegeven. Ik heb een ForEach gebruikt die alle musea ophaalt en een ForEach die alle kunstwerken per musea ophaalt. Dit ging gelijk goed. Alleen de smileys moeten nog. Ik heb de smileys in de folder vernoemd naar hun waarde zodat ze kunnen worden opgehaald met de data van de beoordeling. Als het kunstwerk een beoordeling van -2 heeft, zou het boze gezichtje erbij staan, want deze svg heet -2 en wordt opgehaald met './svg/smiley<%= artwork.beoordeling %>.svg'. Nu de musea pagina. Hier zie je een overzicht van alle musea. Deze worden opgehaald met een ForEach. Met deze pagina is het de bedoeling dat ze op volgorde worden laten zien van beoordelingen. Elke beoordeling van elk kunstwerk per museum wordt bij elkaar opgeteld en het gemiddelde wordt per museum berekend. Voor nu hebben we een placeholder waarop staat wat de gemiddelde beoordeling per museum is. Bijvoorbeeld als de kunstwerken van het museum -1, -2, 0 en 2 hebben gekregen is de gemiddelde beoordeling van dat museum -0.25. Als laatste ben ik deze week bezig geweest met filteren. Met de zoekbalk op de musea pagina en de likes pagina kun je nu filteren op de naam van het museum, het kunstwerk, de artiest en het jaartal.
 
+ 
+Week 7:
+
+Deze week ben ik begonnen met de volgorde van de musea op de musea pagina. De musea zijn nu op volgorde van best beoordeeld tot slechtst beoordeeld. Ik heb ditzelfde ook gedaan voor de likes pagina. Dit was iets moeilijker, want de kunstwerken zitten in een array binnen het museum, deze heb ik nu in dezelfde array gezet met server.js en in de ejs pagina worden ze allemaal met artwork.(variabel) opgeroepen. 
 
 
 

@@ -83,11 +83,28 @@ Ik heb de nachtwacht een blije smiley gegeven waardoor de beoordeling nu op 1 st
 De homepagina is zo goed als af, alleen de CSS moet nog worden afgemaakt. Als volgende pagina ben ik begonnen aan de likes page. Hierin zie je elk kunstwerk die je een beoordeling hebt gegeven, met de bijhorende data en de smiley die je hebt gegeven. Ik heb een ForEach gebruikt die alle musea ophaalt en een ForEach die alle kunstwerken per musea ophaalt. 
 
 
+![image](https://github.com/DylanAbrahams/Dylan-ProjectTECH/assets/143963818/a75b18e8-98fa-4e5c-9623-02cdb9ea3dc8)
+ 
+ 
+ 
+Dit ging gelijk goed. Alleen de smileys moeten nog. Ik heb de smileys in de folder vernoemd naar hun waarde zodat ze kunnen worden opgehaald met de data van de beoordeling. Als het kunstwerk een beoordeling van -2 heeft, zou het boze gezichtje erbij staan, want deze svg heet -2 en wordt opgehaald met ```./svg/smiley<%= artwork.beoordeling %>.svg```. 
 
 ![image](https://github.com/DylanAbrahams/Dylan-ProjectTECH/assets/143963818/ada14351-86ec-4489-b9a8-ccf3aa2a5dac)
 
 
-Dit ging gelijk goed. Alleen de smileys moeten nog. Ik heb de smileys in de folder vernoemd naar hun waarde zodat ze kunnen worden opgehaald met de data van de beoordeling. Als het kunstwerk een beoordeling van -2 heeft, zou het boze gezichtje erbij staan, want deze svg heet -2 en wordt opgehaald met './svg/smiley<%= artwork.beoordeling %>.svg'. Nu de musea pagina. Hier zie je een overzicht van alle musea. Deze worden opgehaald met een ForEach. Met deze pagina is het de bedoeling dat ze op volgorde worden laten zien van beoordelingen. Elke beoordeling van elk kunstwerk per museum wordt bij elkaar opgeteld en het gemiddelde wordt per museum berekend. Voor nu hebben we een placeholder waarop staat wat de gemiddelde beoordeling per museum is. Bijvoorbeeld als de kunstwerken van het museum -1, -2, 0 en 2 hebben gekregen is de gemiddelde beoordeling van dat museum -0.25. Als laatste ben ik deze week bezig geweest met filteren. Met de zoekbalk op de musea pagina en de likes pagina kun je nu filteren op de naam van het museum, het kunstwerk, de artiest en het jaartal.
+Nu de musea pagina. Hier zie je een overzicht van alle musea. Deze worden opgehaald met een ForEach. Met deze pagina is het de bedoeling dat ze op volgorde worden laten zien van beoordelingen. Elke beoordeling van elk kunstwerk per museum wordt bij elkaar opgeteld en het gemiddelde wordt per museum berekend. Voor nu hebben we een placeholder waarop staat wat de gemiddelde beoordeling per museum is. Bijvoorbeeld als de kunstwerken van het museum -1, -2, 0 en 2 hebben gekregen is de gemiddelde beoordeling van dat museum -0.25. 
+
+Overzicht van alle musea, de plaatjes zijn nog placeholders
+
+![image](https://github.com/DylanAbrahams/Dylan-ProjectTECH/assets/143963818/d085061e-ba53-4b14-850a-062a226f838b)
+
+
+Als laatste ben ik deze week bezig geweest met filteren. Met de zoekbalk op de musea pagina en de likes pagina kun je nu filteren op de naam van het museum, het kunstwerk, de artiest en het jaartal.
+
+Als er in de zoekbalk Nachtwacht wordt getypt, komt dit verzoek ook in de URL, er wordt dan gefiltert op Nachtwacht
+
+![image](https://github.com/DylanAbrahams/Dylan-ProjectTECH/assets/143963818/e53d2f57-b563-445f-9575-f2e4e49ab95a)
+
 
  
 <h2>Week 8:</h2>

@@ -37,6 +37,6 @@ Ik heb me deze week veel gefocust op het sorteren van de data op de likes en mus
 Als laatste paar puntjes heb ik wat nieuwe kunstwerken toegevoegd aan de database. Sommige musea hadden maar 2 kunstwerken en die werden daarom heel vaak laten zien op de homepagina. Nu heeft elk museum er minimaal 5. Verder heb ik de afbeeldingen allemaal toegevoegd die nog niet waren opgeslagen (Sem heeft deze paar afbeeldingen van het internet gehaald en ze de juiste resolutie gegeven. Dit zijn de afbeeldingen van de musea en die van de nieuwe kunstwerken. Ik heb ook de beschrijvingen van elk museum vertaald naar het Engels, want ons doelgroep is internationaal. De namen van de kunstwerken blijven wel Nederlands. Ik heb nog wat foutjes uit de website gehaald die te maken hadden met het veranderen van de data: het filteren met de zoekbalk op locatie werkte even niet omdat ik daar een nieuw variabel voor had gemaakt, sommige kunstwerken waren dubbel gebruikt en een paar afbeeldingen kwamen niet overeen met het kunstwerk
 
 
-![65f85731d9404ae5c5204d82](https://github.com/DylanAbrahams/Dylan-ProjectTECH/assets/143963818/71f99eb3-5423-49a0-b409-534f2d721588)
+![hi](https://github.com/DylanAbrahams/Dylan-ProjectTECH/assets/143963818/71f99eb3-5423-49a0-b409-534f2d721588)
 
 

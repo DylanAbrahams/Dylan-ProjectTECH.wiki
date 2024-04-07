@@ -23,7 +23,8 @@ Ik heb afgelopen week samen met mijn team ons gezamelijke website laten werken m
  
  
 Lijst van kunstwerken op volgorde van de database. 
-![image](https://github.com/DylanAbrahams/Dylan-ProjectTECH/assets/143963818/063b131e-e137-4b4c-9f40-05892e1844f8)
+![image](https://raw.githubusercontent.com/DylanAbrahams/Dylan-ProjectTECH/main/assets/143963818/063b131e-e137-4b4c-9f40-05892e1844f8)
+
 
 
 Het idee: je krijgt 1 kunstwerk op je scherm te zien met de bijhorende data, deze kan je dan een rating geven. Je kan kiezen tussen slecht, saai, neutraal, goed en geweldig. Tot nu toe kan ik 1 willekeurige data document laten laden, ik ga een knop toevoegen waardoor hij de volgende zou laden zonder dat hij een gaat loopen. Ik heb nu een knop die ervoor zorgt dat het volgende kunstwerk in de database wordt laten zien. Wanneer het 20ste document wordt geladen, begint hij weer bij document 0. Volgende week ga ik proberen om deze op een random volgorde te laten afspelen.

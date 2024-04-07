@@ -32,15 +32,20 @@ Het idee: je krijgt 1 kunstwerk op je scherm te zien met de bijhorende data, dez
 
 Het is mij gelukt om een knop toe te voegen die je naar het volgende kunstwerk brengt. Voor nu heb ik een 'Volgende' knop. Later wordt deze vervangen met de 5 keuzes die bepalen hoe leuk de gebruiken het kunstwerk vindt. De volgende dag is het me gelukt om de data te laten zien in een random volgorde. 
  
-Willekeurige data
-![image](https://github.com/DylanAbrahams/Dylan-ProjectTECH/assets/143963818/3c0a80e5-54a3-4b60-82e1-ba4298cabe7f)
- 
-Opnieuw gerandomized
-![image](https://github.com/DylanAbrahams/Dylan-ProjectTECH/assets/143963818/da346f90-9632-473f-bccc-52fa0e54a0a6)
+Willekeurige data, de volgende knop is in deze afbeelding al vervangen met de smileys
+
+![image](https://github.com/DylanAbrahams/Dylan-ProjectTECH/assets/143963818/1fe9fef6-d1de-461b-a306-aff41c63f00a)
 
 
 
-Verder heb ik geprogrammeerd dat als je 20 keer op de 'Volgende' knop drukt dat je dan naar een andere pagina gaat. Als een kunstwerk al voorbij is gekomen, wordt deze niet nog een keer afgespeeld. De volgende stap is om plaatjes toe te voegen. Voor elk kunstwerk is een plaatje die erbij wordt laten zien. De plaatjes zijn niet in de database, want MongoDB slaat alles als document op. Ze kunnen alleen tekst opslaan. Ik heb alle afbeeldingen van kunst in een /uploads folder gezet en heb elke afbeelding de naam gegeven van het ID van het kunstwerk op MongoDB. In het EJS bestand worden de plaatjes opgehaald met <%= art._id %>.jpg wat ervoor zorgt dat het ID wordt opgeroepen met .jpg er achter, wat ervoor zorgt dat de afbeelding wordt opgeroepen. Als laatste is het gelukt om mijn pagina te combineren met die van de frontenders. Ik heb mijn code toegepast op hun HTML en CSS en deze werkt. Het enige wat we moeten veranderen zijn de beoordelingsknoppen. De frontenders hadden img's gebruikt, maar ik had een button gebruikt. Dit moeten we dus nog oplossen.
+Verder heb ik geprogrammeerd dat als je 20 keer op de 'Volgende' knop drukt dat je dan naar een andere pagina gaat. Als een kunstwerk al voorbij is gekomen, wordt deze niet nog een keer afgespeeld. De volgende stap is om plaatjes toe te voegen. Voor elk kunstwerk is een plaatje die erbij wordt laten zien. De plaatjes zijn niet in de database, want MongoDB slaat alles als document op. Ze kunnen alleen tekst opslaan. Ik heb alle afbeeldingen van kunst in een /uploads folder gezet en heb elke afbeelding de naam gegeven van het ID van het kunstwerk op MongoDB.
+
+Alle afbeeldingen met de namen van hun IDs in een folder
+
+![image](https://github.com/DylanAbrahams/Dylan-ProjectTECH/assets/143963818/15d2d1e0-19cc-49f1-a1d1-11e09a40f6f0)
+
+
+In het EJS bestand worden de plaatjes opgehaald met ```<%= art._id %>.jpg``` wat ervoor zorgt dat het ID wordt opgeroepen met .jpg er achter, wat ervoor zorgt dat de afbeelding wordt opgeroepen. Als laatste is het gelukt om mijn pagina te combineren met die van de frontenders. Ik heb mijn code toegepast op hun HTML en CSS en deze werkt. Het enige wat we moeten veranderen zijn de beoordelingsknoppen. De frontenders hadden img's gebruikt, maar ik had een button gebruikt. Dit moeten we dus nog oplossen.
 
 
 <h2>Week 6:</h2>

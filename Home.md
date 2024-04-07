@@ -21,11 +21,15 @@ Ik heb afgelopen week samen met mijn team ons gezamelijke website laten werken m
 Lijst van kunstwerken op volgorde van de database. 
 
 <img src="https://github.com/DylanAbrahams/Dylan-ProjectTECH/assets/143963818/063b131e-e137-4b4c-9f40-05892e1844f8" alt="image">
+ 
 
 
+Het idee: je krijgt 1 kunstwerk op je scherm te zien met de bijhorende data, deze kan je dan een rating geven. Je kan kiezen tussen slecht, saai, neutraal, goed en geweldig. 
 
+Ik heb in MongoDB een lijst gemaakt met data die in server.js wordt opgehaald met ```const collectionArt = client.db(process.env.DB_COLLECTION2).collection(process.env.DB_NAME2);``` deze collections worden verbonden met MongoDB via het .env bestand
+In de database is er per document 1 kunstwerk, waarin er een ID, de naam, de artiest, het museum en het jaartal te zien is.
 
-Het idee: je krijgt 1 kunstwerk op je scherm te zien met de bijhorende data, deze kan je dan een rating geven. Je kan kiezen tussen slecht, saai, neutraal, goed en geweldig. Tot nu toe kan ik 1 willekeurige data document laten laden, ik ga een knop toevoegen waardoor hij de volgende zou laden zonder dat hij een gaat loopen. Ik heb nu een knop die ervoor zorgt dat het volgende kunstwerk in de database wordt laten zien. Wanneer het 20ste document wordt geladen, begint hij weer bij document 0. Volgende week ga ik proberen om deze op een random volgorde te laten afspelen.
+Tot nu toe kan ik 1 willekeurige data document laten laden, ik ga een knop toevoegen waardoor hij de volgende zou laden zonder dat hij een gaat loopen. Ik heb nu een knop die ervoor zorgt dat het volgende kunstwerk in de database wordt laten zien. Wanneer het 20ste document wordt geladen, begint hij weer bij document 0. Volgende week ga ik proberen om deze op een random volgorde te laten afspelen.
  
  
 <h2>Week 5:</h2>
@@ -46,11 +50,21 @@ Alle afbeeldingen met de namen van hun IDs in een folder
 
 
 In het EJS bestand worden de plaatjes opgehaald met ```<%= art._id %>.jpg``` wat ervoor zorgt dat het ID wordt opgeroepen met .jpg er achter, wat ervoor zorgt dat de afbeelding wordt opgeroepen. Als laatste is het gelukt om mijn pagina te combineren met die van de frontenders. Ik heb mijn code toegepast op hun HTML en CSS en deze werkt. Het enige wat we moeten veranderen zijn de beoordelingsknoppen. De frontenders hadden img's gebruikt, maar ik had een button gebruikt. Dit moeten we dus nog oplossen.
-
-
+ 
+Het homescherm met CSS
+![image](https://github.com/DylanAbrahams/Dylan-ProjectTECH/assets/143963818/fe8a1699-b882-472f-81b7-921e2fd2cf34)
+ 
+ 
 <h2>Week 6:</h2>
 
-Deze week moest ik de data die we hadden in onze database opnieuw indelen. Onze data was ingedeeld per kunstwerk. Elk kunstwerk had een eigen ID, museum, artiest en jaartal. Het probleem daarbij is dat ondanks sommige kunstwerken hetzelfde museum hebben, ze niet als hetzelfde museum worden geregristeerd omdat ze niet hetzelfde ID hebben. De data wordt ingedeeld per museum. Elk museum heeft een naam en een array, in die array komen alle kunstwerken van dat museum met de bijhorende data. Nu de code nog. Het kunstwerk, jaartal en artiest worden nu in een aparte array ingeladen, dus de code waarmee deze data wordt opgehaald moet worden veranderd. Ik had vaak het probleem dat alleen het eerste kunstwerk per museum werd ingeladen, of dat alleen de naam van het museum wordt ingeladen zonder de rest van de data. Uiteindelijk was het gelukt. Het willekeurige kunstwerk wordt bepaald door eerst het museum te randomizen en daarna het kunstwerk te randomizen. Nu dat we random kunstwerken in kunnen laden is de volgende stap om ze een beoordeling te kunnen geven. Ik heb per kunstwerk een nieuw variabel aangemaakt in de database genaamd 'Beoordeling'. Deze staat standaard op 0, maar wordt door de smileys op het homescherm veranderd naar een nummer tussen -2 en 2. Niet leuk is negatief getal, leuk is positief getal, 0 is neutraal. Elke smiley heeft een eigen value en daarmee wordt bepaald welke beoordeling elke smiley zou geven aan het kunstwerk.
+Deze week moest ik de data die we hadden in onze database opnieuw indelen. Onze data was ingedeeld per kunstwerk. Elk kunstwerk had een eigen ID, museum, artiest en jaartal. Het probleem daarbij is dat ondanks sommige kunstwerken hetzelfde museum hebben, ze niet als hetzelfde museum worden geregristeerd omdat ze niet hetzelfde ID hebben. De data wordt ingedeeld per museum. Elk museum heeft een naam en een array, in die array komen alle kunstwerken van dat museum met de bijhorende data.
+
+Nu is er 1 document per museum ipv per kunstwerk, elk museum heeft nu de bijhorende kunstwerken met de data die daarbij hoort 
+ 
+![image](https://github.com/DylanAbrahams/Dylan-ProjectTECH/assets/143963818/fc03bbe1-baac-4afc-b091-c8be2d5e3b6c)
+
+ 
+Nu de code nog. Het kunstwerk, jaartal en artiest worden nu in een aparte array ingeladen, dus de code waarmee deze data wordt opgehaald moet worden veranderd. Ik had vaak het probleem dat alleen het eerste kunstwerk per museum werd ingeladen, of dat alleen de naam van het museum wordt ingeladen zonder de rest van de data. Uiteindelijk was het gelukt. Het willekeurige kunstwerk wordt bepaald door eerst het museum te randomizen en daarna het kunstwerk te randomizen. Nu dat we random kunstwerken in kunnen laden is de volgende stap om ze een beoordeling te kunnen geven. Ik heb per kunstwerk een nieuw variabel aangemaakt in de database genaamd 'Beoordeling'. Deze staat standaard op 0, maar wordt door de smileys op het homescherm veranderd naar een nummer tussen -2 en 2. Niet leuk is negatief getal, leuk is positief getal, 0 is neutraal. Elke smiley heeft een eigen value en daarmee wordt bepaald welke beoordeling elke smiley zou geven aan het kunstwerk.
 
 
 

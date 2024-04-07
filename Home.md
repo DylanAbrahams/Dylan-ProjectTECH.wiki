@@ -139,7 +139,7 @@ Musea pagina gesorteerd op afstand
 Als puntjes op de I heb ik wat nieuwe kunstwerken toegevoegd aan de database. Sommige musea hadden maar 2 kunstwerken en die werden daarom heel vaak laten zien op de homepagina. Nu heeft elk museum er minimaal 5. Verder heb ik de afbeeldingen allemaal toegevoegd die nog niet waren opgeslagen (Sem heeft deze paar afbeeldingen van het internet gehaald en ze de juiste resolutie gegeven. Dit zijn de afbeeldingen van de musea en die van de nieuwe kunstwerken. Ik heb ook de beschrijvingen van elk museum vertaald naar het Engels, want ons doelgroep is internationaal. De namen van de kunstwerken blijven wel Nederlands. Ik heb nog wat foutjes uit de website gehaald die te maken hadden met het veranderen van de data: het filteren met de zoekbalk op locatie werkte even niet omdat ik daar een nieuw variabel voor had gemaakt, sommige kunstwerken waren dubbel gebruikt en een paar afbeeldingen kwamen niet overeen met het kunstwerk etc.
 
 Als laatste wilde ik wat functies beschrijven die helaas niet (af) zijn gemaakt:
- - Eigen beoordelingen, als er nu wordt beoordeelt veranderd de beoordeling voor de hele site.
+ - Eigen beoordelingen, als er nu wordt beoordeeld veranderd de beoordeling voor de hele site.
  - Manieren om beoordelingen en accounts van anderen te zien
  - Werkende afstand tussen eigen locatie en locatie van het museum
  - Kaart om je de weg te wijzen naar een museum

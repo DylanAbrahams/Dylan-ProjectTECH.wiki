@@ -23,7 +23,9 @@ Ik heb afgelopen week samen met mijn team ons gezamelijke website laten werken m
  
  
 Lijst van kunstwerken op volgorde van de database. 
-![image](https://raw.githubusercontent.com/DylanAbrahams/Dylan-ProjectTECH/main/assets/143963818/063b131e-e137-4b4c-9f40-05892e1844f8)
+
+<img src="https://github.com/DylanAbrahams/Dylan-ProjectTECH/assets/143963818/063b131e-e137-4b4c-9f40-05892e1844f8" alt="image" style="max-width:300px;">
+
 
 
 

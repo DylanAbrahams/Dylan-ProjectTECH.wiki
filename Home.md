@@ -5,7 +5,8 @@ Dit is de wiki van Dylan Abrahams van Team 1 van Project Tech Blok 3 Klas 2. Hie
 <h2>Week 3:</h2>
 
 Deze week hebben we een definitief thema dat we willen toepassen op onze matchingsite: Kunst & Musea. We gaan dus een database maken met kunst, waar de bijhorende gegevens bij zitten zoals de naam, de artiest, het museum, het jaartal etc. Wij maken ons product voor kunstliefhebbers die weinig kennis hebben over de kunst/musea die in Nederland te vinden is. De bedoeling is dat je 1 kunstwerk op je scherm ziet en dat je kan bepalen hoe leuk je deze vind op een schaal van 1 tot 5, 1 voor saai, 5 voor geweldig. Ik heb een beetje geoefend op codepen met het schrijven van een algoritme met Codepen.
-<img src="https://raw.githubusercontent.com/DylanAbrahams/Dylan-ProjectTECH/main/assets/143963818/9a359466-044a-473c-9b65-f5adbc7f904b" alt="image" style="width:300px;">
+![image](https://raw.githubusercontent.com/DylanAbrahams/Dylan-ProjectTECH/main/assets/143963818/9a359466-044a-473c-9b65-f5adbc7f904b)
+
 
 
 

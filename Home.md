@@ -5,22 +5,41 @@ Dit is de wiki van Dylan Abrahams van Team 1 van Project Tech Blok 3 Klas 2. Hie
 <h2>Week 3:</h2>
 
 Deze week hebben we een definitief thema dat we willen toepassen op onze matchingsite: Kunst & Musea. We gaan dus een database maken met kunst, waar de bijhorende gegevens bij zitten zoals de naam, de artiest, het museum, het jaartal etc. Wij maken ons product voor kunstliefhebbers die weinig kennis hebben over de kunst/musea die in Nederland te vinden is. De bedoeling is dat je 1 kunstwerk op je scherm ziet en dat je kan bepalen hoe leuk je deze vind op een schaal van 1 tot 5, 1 voor saai, 5 voor geweldig. Ik heb een beetje geoefend op codepen met het schrijven van een algoritme met Codepen.
-![image](https://raw.githubusercontent.com/DylanAbrahams/Dylan-ProjectTECH/main/assets/143963818/9a359466-044a-473c-9b65-f5adbc7f904b)
 
+![image](https://github.com/DylanAbrahams/Dylan-ProjectTECH/assets/143963818/f1da8d5a-6c8d-4be3-bab6-b84d27f01755)
 
 
 
 Dit is alleen niet met een database maar met een JSON bestand (maar dan los in de JavaScript). Het was gelukt om een werkend systeem te maken maar er werden wel nieuwe variabelen voor de musea aangemaakt. Hier zal ik dus later een oplossing voor moeten vinden zodat het werkt met een database. Later in de week is het mij gelukt om mijn website te verbinden met MongoDB. Ik kan al data posten naar de database dmv een formulier.
 
+
+ 
+ 
 <h2>Week 4:</h2>
 
-Ik heb afgelopen week samen met mijn team ons gezamelijke website laten werken met nodemon, express, dotenv etc. Nu kunnen we de data uit MongoDB ophalen en ook posten. Nu kunnen we beginnen met onze eigen onderdelen. Ik ga de main funcite maken voor het kiezen van een museum. 
+Ik heb afgelopen week samen met mijn team ons gezamelijke website laten werken met nodemon, express, dotenv etc. Nu kunnen we de data uit MongoDB ophalen en ook posten. Nu kunnen we beginnen met onze eigen onderdelen. Ik ga de main funcite maken voor het kiezen van een museum. Wanneer deze functie af is, dan ga ik beginnen met een overzichtpagina waarin je je beoordeelde kunst kan filteren en sorteren. 
+ 
+ 
+Lijst van kunstwerken op volgorde van de database. 
+![image](https://github.com/DylanAbrahams/Dylan-ProjectTECH/assets/143963818/063b131e-e137-4b4c-9f40-05892e1844f8)
+
+
 Het idee: je krijgt 1 kunstwerk op je scherm te zien met de bijhorende data, deze kan je dan een rating geven. Je kan kiezen tussen slecht, saai, neutraal, goed en geweldig. Tot nu toe kan ik 1 willekeurige data document laten laden, ik ga een knop toevoegen waardoor hij de volgende zou laden zonder dat hij een gaat loopen. Ik heb nu een knop die ervoor zorgt dat het volgende kunstwerk in de database wordt laten zien. Wanneer het 20ste document wordt geladen, begint hij weer bij document 0. Volgende week ga ik proberen om deze op een random volgorde te laten afspelen.
  
  
 <h2>Week 5:</h2>
 
-Het is mij gelukt om een knop toe te voegen die je naar het volgende kunstwerk brengt. Voor nu heb ik een 'Volgende' knop. Later wordt deze vervangen met de 5 keuzes die bepalen hoe leuk de gebruiken het kunstwerk vindt. De volgende dag is het me gelukt om de data te laten zien in een random volgorde. Verder heb ik geprogrammeerd dat als je 20 keer op de 'Volgende' knop drukt dat je dan naar een andere pagina gaat. Als een kunstwerk al voorbij is gekomen, wordt deze niet nog een keer afgespeeld. De volgende stap is om plaatjes toe te voegen. Voor elk kunstwerk is een plaatje die erbij wordt laten zien. De plaatjes zijn niet in de database, want MongoDB slaat alles als document op. Ze kunnen alleen tekst opslaan. Ik heb alle afbeeldingen van kunst in een /uploads folder gezet en heb elke afbeelding de naam gegeven van het ID van het kunstwerk op MongoDB. In het EJS bestand worden de plaatjes opgehaald met <%= art._id %>.jpg wat ervoor zorgt dat het ID wordt opgeroepen met .jpg er achter, wat ervoor zorgt dat de afbeelding wordt opgeroepen. Als laatste is het gelukt om mijn pagina te combineren met die van de frontenders. Ik heb mijn code toegepast op hun HTML en CSS en deze werkt. Het enige wat we moeten veranderen zijn de beoordelingsknoppen. De frontenders hadden img's gebruikt, maar ik had een button gebruikt. Dit moeten we dus nog oplossen.
+Het is mij gelukt om een knop toe te voegen die je naar het volgende kunstwerk brengt. Voor nu heb ik een 'Volgende' knop. Later wordt deze vervangen met de 5 keuzes die bepalen hoe leuk de gebruiken het kunstwerk vindt. De volgende dag is het me gelukt om de data te laten zien in een random volgorde. 
+ 
+Willekeurige data
+![image](https://github.com/DylanAbrahams/Dylan-ProjectTECH/assets/143963818/3c0a80e5-54a3-4b60-82e1-ba4298cabe7f)
+ 
+Opnieuw gerandomized
+![image](https://github.com/DylanAbrahams/Dylan-ProjectTECH/assets/143963818/da346f90-9632-473f-bccc-52fa0e54a0a6)
+
+
+
+Verder heb ik geprogrammeerd dat als je 20 keer op de 'Volgende' knop drukt dat je dan naar een andere pagina gaat. Als een kunstwerk al voorbij is gekomen, wordt deze niet nog een keer afgespeeld. De volgende stap is om plaatjes toe te voegen. Voor elk kunstwerk is een plaatje die erbij wordt laten zien. De plaatjes zijn niet in de database, want MongoDB slaat alles als document op. Ze kunnen alleen tekst opslaan. Ik heb alle afbeeldingen van kunst in een /uploads folder gezet en heb elke afbeelding de naam gegeven van het ID van het kunstwerk op MongoDB. In het EJS bestand worden de plaatjes opgehaald met <%= art._id %>.jpg wat ervoor zorgt dat het ID wordt opgeroepen met .jpg er achter, wat ervoor zorgt dat de afbeelding wordt opgeroepen. Als laatste is het gelukt om mijn pagina te combineren met die van de frontenders. Ik heb mijn code toegepast op hun HTML en CSS en deze werkt. Het enige wat we moeten veranderen zijn de beoordelingsknoppen. De frontenders hadden img's gebruikt, maar ik had een button gebruikt. Dit moeten we dus nog oplossen.
 
 
 <h2>Week 6:</h2>

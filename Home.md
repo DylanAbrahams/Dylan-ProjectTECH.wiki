@@ -10,14 +10,14 @@ Deze week hebben we een definitief thema dat we willen toepassen op onze matchin
 
 
 
-Dit is alleen niet met een database maar met een JSON bestand (maar dan los in de JavaScript). Het was gelukt om een werkend systeem te maken maar er werden wel nieuwe variabelen voor de musea aangemaakt. Hier zal ik dus later een oplossing voor moeten vinden zodat het werkt met een database. Later in de week is het mij gelukt om mijn website te verbinden met MongoDB. Ik kan al data posten naar de database dmv een formulier.
+Dit is alleen niet met een database maar met een JSON bestand (maar dan los in de JavaScript). Het was gelukt om een werkend systeem te maken maar er werden wel nieuwe variabelen voor de musea aangemaakt. Hier zal ik dus later een oplossing voor moeten vinden zodat het werkt met een database. Later in de week is het mij gelukt om mijn website te verbinden met MongoDB. Ik kan al data posten naar de database dmv een formulier. Ik had zelf best veel moeite om dit te doen, maar Sybren had het al snel onder de knie. Hij heeft mij geholpen met het verbinden met MongoDB en Liam heeft mij ook geholpen met het installeren van een paar packages waaronder de mogelijkheid om de server te starten met ```npm run dev```, waardoor ik veranderingen kan maken zonder de server te hoeven restarten.
 
 
  
  
 <h2>Week 4:</h2>
 
-Ik heb afgelopen week samen met mijn team ons gezamelijke website laten werken met nodemon, express, dotenv etc. Nu kunnen we de data uit MongoDB ophalen en ook posten. Nu kunnen we beginnen met onze eigen onderdelen. Ik ga de main funcite maken voor het kiezen van een museum. Wanneer deze functie af is, dan ga ik beginnen met een overzichtpagina waarin je je beoordeelde kunst kan filteren en sorteren. 
+Ik heb afgelopen week samen met mijn team ons gezamelijke website laten werken met nodemon, express, dotenv etc. We hebben gekeken in ons package.json bestand van onze individuele websites om te zien wat we allemaal nodig hadden en konden onze team website daarmee namaken. Nu kunnen we de data uit MongoDB ophalen en ook posten. We hebben het MongoDB account van Sybren gebruikt om de data op te halen. Nu kunnen we beginnen met onze eigen onderdelen. Ik ga de main functie maken voor het kiezen van een museum. Wanneer deze functie af is, dan ga ik beginnen met een overzichtpagina waarin je je beoordeelde kunst kan filteren en sorteren. 
  
  
 Lijst van kunstwerken op volgorde van de database. 
@@ -52,6 +52,8 @@ Alle afbeeldingen met de namen van hun IDs in een folder
 
 
 In het EJS bestand worden de plaatjes opgehaald met ```<%= art._id %>.jpg``` wat ervoor zorgt dat het ID wordt opgeroepen met .jpg er achter, wat ervoor zorgt dat de afbeelding wordt opgeroepen. Als laatste is het gelukt om mijn pagina te combineren met die van de frontenders. Ik heb mijn code toegepast op hun HTML en CSS en deze werkt. Het enige wat we moeten veranderen zijn de beoordelingsknoppen. De frontenders hadden img's gebruikt, maar ik had een button gebruikt. Dit moeten we dus nog oplossen.
+
+Ik heb samen met Ruben en Sem (de 2 frontenders uit het team) besproken hoe zij de pagina's willen vormgeven en heb daar rekening mee gehouden. 
  
 Het homescherm met CSS
 ![image](https://github.com/DylanAbrahams/Dylan-ProjectTECH/assets/143963818/fe8a1699-b882-472f-81b7-921e2fd2cf34)
